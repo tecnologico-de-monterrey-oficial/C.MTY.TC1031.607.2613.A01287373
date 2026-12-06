@@ -1,0 +1,186 @@
+
+paso 1: cargar alumnos
+sondeo lineal
+[0] VACIA
+[1] VACIA
+[2] A01724563 (h=2)
+[3] A01726485 (h=2)
+[4] A00845219 (h=4)
+[5] A01287373 (h=5)
+[6] A01572201 (h=5)
+[7] A00845716 (h=5)
+[8] A01724225 (h=5)
+[9] A01287652 (h=5)
+[10] A01287161 (h=10)
+[11] A00843645 (h=11)
+[12] A01283256 (h=11)
+[13] A01107823 (h=7)
+[14] A01106491 (h=8)
+[15] A01725682 (h=5)
+[16] A01285431 (h=16)
+[17] A01287044 (h=17)
+[18] A00846007 (h=17)
+[19] A00844457 (h=17)
+[20] A01287914 (h=19)
+[21] A00844802 (h=21)
+[22] A00845422 (h=21)
+[23] A01104582 (h=21)
+[24] A00846231 (h=24)
+[25] A00847592 (h=21)
+[26] A00843876 (h=25)
+[27] A01286742 (h=25)
+[28] A01109253 (h=11)
+[29] A01728341 (h=29)
+[30] VACIA
+n: 28
+m: 31
+factor de carga: 0.90
+vacias: 3
+colisiones: 18
+borradas: 0
+bloque mas largo: 28
+promedio de sondeos: 3.32
+
+paso 2: bajas
+[0] VACIA
+[1] VACIA
+[2] A01724563 (h=2)
+[3] A01726485 (h=2)
+[4] A00845219 (h=4)
+[5] A01287373 (h=5)
+[6] A01572201 (h=5)
+[7] A00845716 (h=5)
+[8] A01724225 (h=5)
+[9] A01287652 (h=5)
+[10] BORRADA
+[11] A00843645 (h=11)
+[12] A01283256 (h=11)
+[13] A01107823 (h=7)
+[14] A01106491 (h=8)
+[15] A01725682 (h=5)
+[16] A01285431 (h=16)
+[17] BORRADA
+[18] A00846007 (h=17)
+[19] A00844457 (h=17)
+[20] A01287914 (h=19)
+[21] BORRADA
+[22] A00845422 (h=21)
+[23] A01104582 (h=21)
+[24] A00846231 (h=24)
+[25] A00847592 (h=21)
+[26] A00843876 (h=25)
+[27] A01286742 (h=25)
+[28] A01109253 (h=11)
+[29] A01728341 (h=29)
+[30] VACIA
+
+paso 3: busquedas
+A01724225: encontrada, casilla: 8, sondeos: 4
+sin lapidas: encontrada, casilla: 8, sondeos: 4
+A00846007: encontrada, casilla: 18, sondeos: 2
+sin lapidas: no encontrada, casilla: -1, sondeos: 1
+A00844457: encontrada, casilla: 19, sondeos: 3
+sin lapidas: no encontrada, casilla: -1, sondeos: 1
+A00845422: encontrada, casilla: 22, sondeos: 2
+sin lapidas: no encontrada, casilla: -1, sondeos: 1
+A00843645: encontrada, casilla: 11, sondeos: 1
+sin lapidas: encontrada, casilla: 11, sondeos: 1
+A01287161: no encontrada, casilla: -1, sondeos: 21
+sin lapidas: no encontrada, casilla: -1, sondeos: 1
+fallas sin lapidas: 3
+
+paso 4: altas
+A00846007: rechazada, casilla: 18, sondeos: 2
+A01700026: insertada, casilla: 17, sondeos: 14
+A01287161: insertada, casilla: 10, sondeos: 21
+A01700009: insertada, casilla: 0, sondeos: 1
+
+paso 5: estadisticas
+n: 28
+m: 31
+factor de carga: 0.90
+vacias: 2
+colisiones: 18
+borradas: 1
+bloque mas largo: 28
+promedio de sondeos: 3.32
+promedio anterior: 3.32
+promedio actual: 3.32
+
+paso 6: rehash a 67
+sondeo lineal
+[0] VACIA
+[1] A01109253 (h=1)
+[2] VACIA
+[3] VACIA
+[4] VACIA
+[5] A01283256 (h=5)
+[6] VACIA
+[7] A01286742 (h=7)
+[8] VACIA
+[9] A01728341 (h=9)
+[10] VACIA
+[11] A00843876 (h=11)
+[12] VACIA
+[13] VACIA
+[14] A00845219 (h=14)
+[15] VACIA
+[16] A00845422 (h=16)
+[17] VACIA
+[18] A01700009 (h=18)
+[19] VACIA
+[20] A01104582 (h=20)
+[21] A00846231 (h=21)
+[22] VACIA
+[23] VACIA
+[24] A01287161 (h=24)
+[25] VACIA
+[26] VACIA
+[27] VACIA
+[28] VACIA
+[29] A01726485 (h=29)
+[30] A01725682 (h=30)
+[31] VACIA
+[32] VACIA
+[33] VACIA
+[34] VACIA
+[35] A01287373 (h=35)
+[36] A01285431 (h=36)
+[37] A01700026 (h=35)
+[38] VACIA
+[39] VACIA
+[40] A01287914 (h=40)
+[41] VACIA
+[42] A00845716 (h=42)
+[43] A00847592 (h=42)
+[44] VACIA
+[45] A01107823 (h=45)
+[46] A01572201 (h=46)
+[47] A01724225 (h=47)
+[48] A01287652 (h=46)
+[49] A00843645 (h=48)
+[50] A01724563 (h=50)
+[51] VACIA
+[52] VACIA
+[53] A01106491 (h=53)
+[54] VACIA
+[55] VACIA
+[56] A00844457 (h=56)
+[57] VACIA
+[58] VACIA
+[59] VACIA
+[60] VACIA
+[61] VACIA
+[62] VACIA
+[63] VACIA
+[64] VACIA
+[65] A00846007 (h=65)
+[66] VACIA
+n: 28
+m: 67
+factor de carga: 0.42
+vacias: 39
+colisiones: 4
+borradas: 0
+bloque mas largo: 6
+promedio de sondeos: 1.21
